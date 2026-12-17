@@ -38,10 +38,10 @@ You need to have **Python 3.8** (or newer) and **pip** installed on your system.
 
 1.  **Clone the repository:**
 
-    ```bash
+   ```bash
    git clone https://github.com/ShikhaNegi-09/Rainfall-Prediction-System.git
    cd Rainfall-Prediction-System
-    ```
+   ```
 
 2.  **Create a virtual environment** (recommended):
 
@@ -108,7 +108,7 @@ The prediction model is an XGBoost Classifier. It's an advanced implementation o
 
 Algorithm: XGBoost (Extreme Gradient Boosting)
 
-**Dataset:** Trained on the rainfall dataset provided in `Rainfall.csv`.
+**Dataset:** Trained on the rainfall dataset provided in [`Rainfall.csv`](./Rainfall.csv).
 
 Features: Uses [7] features, including 'pressure', 'dewpoint', 'humidity', 'cloud', 'sunshine', 'winddirection', 'windspeed'.
 
